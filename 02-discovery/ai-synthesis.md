@@ -5,8 +5,10 @@ Moment of misery / red flag #2: Drivers lose access to their routes during activ
 Moment of misery / red flag #3: Dispatchers operate on outdated information.
 Product Health & Insights Summary (Claude's output): RouteLogic — Product Health & Insights Summary
 Executive summary
+
 RouteLogic has strong enterprise capabilities and reporting, but its frontline experience suffers from significant reliability and usability problems. Drivers and dispatchers increasingly depend on WhatsApp, phone calls and paper backups because essential workflows are slow, synchronization is delayed, and the application cannot reliably support field conditions. This disconnect threatens frontline adoption, competitive positioning and enterprise customer renewals.
 Key thematic findings
+
 Technical Stability — Critical
 Mid-route crashes result in lost delivery stops.
 Offline functionality fails on rural routes.
