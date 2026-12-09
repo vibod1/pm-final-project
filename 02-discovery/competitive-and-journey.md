@@ -1,41 +1,26 @@
-RouteLogic Foundations — Future-State Journey Map
-Persona: Diego — Frontline Delivery Driver  
-Role: Regional delivery driver responsible for daily routes, proof of delivery and exception reporting.  
-Goal: Complete deliveries quickly and accurately while keeping dispatch informed without interrupting physical delivery work.
-Strategic direction
-Reclaim operational simplicity by stripping away legacy noise and making RouteLogic the fastest, most dependable tool for everyday field work.
-Value proposition: Give frontline teams a simple, reliable way to capture delivery events, report exceptions and communicate progress at the job site, while giving dispatchers and enterprise leaders a trusted, connected view of operations.
-Future-state journey timeline
-Preparation → Delivery execution → Exception handling → Confirmation
-1. Start confidently
-User action: Opens RouteLogic and accesses today's complete stop list.
-Internal state: Feels prepared and confident that route details remain available, including offline.
-Pain point addressed: Missing stop lists, poor connectivity and reliance on screenshots or paper manifests.
-Action → Benefit: Access the complete route instantly → Start without paper backups.
-2. Execute effortlessly
-User action: Opens a stop, completes the handoff and marks it delivered with minimal interaction.
-Internal state: Stays focused on the customer and package, not on navigating the app.
-Pain point addressed: Three-screen completion flow and cumbersome actions in rain or while carrying parcels.
-Action → Benefit: Complete a delivery with minimal taps → Save time at every stop.
-3. Resolve exceptions
-User action: Captures proof of delivery or reports a failed delivery directly in RouteLogic.
-Internal state: Knows the evidence is saved and the dispatcher has the information needed.
-Pain point addressed: Silent photo failures, repeated uploads and WhatsApp-based exception reporting.
-Action → Benefit: Submit evidence and exceptions in one flow → Avoid retries and calls.
-4. Close with confidence
-User action: Reviews completed stops and receives confirmation that delivery progress is synchronized.
-Internal state: Trusts that dispatch sees accurate progress without a separate message or phone call.
-Pain point addressed: Stale dashboards, delayed status updates and manual progress reporting.
-Action → Benefit: Sync delivery status automatically → Give dispatch trusted visibility.
-Three competitive advantages over manual workarounds
-Faster everyday execution  
-Simple core workflows reduce the effort of updating deliveries compared with messages, calls and paper records.
-Reliable field operations  
-Offline route access and dependable evidence capture reduce the need for screenshots and manual backups.
-Connected operational intelligence  
-Events captured at the source create a more consistent view for drivers, dispatchers and enterprise leaders.
-Intended outcome
-One workflow. One operational truth. Zero manual workarounds.
-Make RouteLogic the fastest way for drivers to do everyday work — and the trusted source of operational visibility for the enterprise.
----
-Future-state concept based on the RouteLogic user interviews and bug reports. Proposed outcomes require validation with field teams.
+# Competitive Analysis & Journey Map (Module 2)
+
+## Responses
+- **Role, who are you solving for? (the specific user segment or profile):** The frontline execution user
+Role: A regional delivery driver responsible for completing daily delivery routes, recording proof of delivery and reporting exceptions.
+- **Goal, what is this user ultimately trying to achieve?:** Goal: Complete deliveries quickly and accurately while keeping dispatch informed without interrupting the physical delivery work.
+- **Friction, the main barrier (moment of misery) stopping them from succeeding:** Friction — Moment of Misery: Marking a delivery requires three screens and multiple taps, even when working in the rain with a package in one hand. When the app becomes too cumbersome or crashes mid-route, Diego abandons it for WhatsApp, phone calls and paper manifests.
+- **External tools, the outside platforms or tools the user is forced to use:** WhatsApp / group chats, phone calls, paper delivery manifests, smartphone screenshots and repeated photo uploads.
+- **The process, the 3 to 5 manual steps the user takes to get the job done:** 1. Takes screenshots or keeps a paper manifest before starting the route. 
+
+ 2. Completes a delivery but avoids navigating three screens to mark it delivered. 
+
+ 3. Sends delivery updates to the dispatcher through WhatsApp. 
+
+ 4. Calls the office when the app crashes or route information disappears. 
+
+ 5. Retakes and resends proof-of-delivery photos when uploads fail.
+- **Core frustration, the exact moment the process feels most “broken”:** Standing at a customer's doorstep, potentially in the rain, holding a package in one hand, Diego must navigate three screens just to mark a delivery complete. When the app crashes or loses connectivity, he cannot reliably access his remaining stops and must switch to phone calls or paper backups.
+- **The evidence, a specific quote or behavior from the research that proves this:** UXR-01: "In the rain, at a doorstep, with a package in one hand. I've started just texting my dispatcher instead." 
+
+ UXR-03: App crashed mid-route and lost remaining stops; driver called the office to recover the route. 
+
+ UXR-12: Five of seven drivers keep a paper manifest as a backup. 
+
+ BUG-2055: Marking delivered requires three taps across three screens.
+- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** https://github.com/vibod1/pm-final-project/blob/main/02-discovery/journey-map.md
