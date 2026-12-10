@@ -45,4 +45,4 @@ I had to make the workflow clearer:
 The key update: I made offline handling a complete workflow, not just an offline toggle. The driver must know whether the record is saved locally, successfully submitted, or awaiting synchronisation.
 
 This strengthened the PRD's reliability and auditability requirements without expanding the feature's scope.
-- **My prototype, as a link or a screenshot (publish or share from your tool; in Lovable that is Share → Share Preview, in Bolt Publish → Web. No share URL? Screenshot the working flow):** My prototype, as a link
+- **My prototype, as a link or a screenshot (publish or share from your tool; in Lovable that is Share → Share Preview, in Bolt Publish → Web. No share URL? Screenshot the working flow):** https://htmlpreview.github.io/?https://github.com/vibod1/pm-final-project/blob/main/04-roadmap/routelogic_editable_delivery_map_prototype.html
