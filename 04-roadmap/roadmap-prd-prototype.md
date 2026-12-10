@@ -96,4 +96,4 @@ The "No" I'm protecting the scope from
 I'm saying NO to adding more AI capabilities, executive dashboards and secondary enhancements this sprint when frontline users still struggle with basic delivery confirmation, compliance and reporting.
 
 My scope principle: Evidence over enthusiasm. Fix the biggest user pain first, prove measurable impact, and only then expand the product.
-- **Prototype/roadmap screenshot link (paste into your deliverables):** file:///C:/Users/VIBOD1/Downloads/routelogic_velocity_roadmap.html
+- **Prototype/roadmap screenshot link (paste into your deliverables):** https://htmlpreview.github.io/?https://github.com/vibod1/pm-final-project/blob/main/04-roadmap/routelogic_velocity_roadmap.html
