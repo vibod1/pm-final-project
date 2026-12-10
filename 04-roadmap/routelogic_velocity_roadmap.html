@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RouteLogic Velocity — Interactive Product Roadmap</title>
+<style>
+:root{--ink:#172033;--muted:#5b6678;--bg:#f4f6fa;--line:#dce2eb;--green:#16845b;--blue:#3478bd;--gray:#778397;--red:#b94b4b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:36px 22px 52px}
+.eyebrow{font-size:.78rem;letter-spacing:.12em;font-weight:800;color:var(--muted)}
+h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.08;margin:.35rem 0}.intro{color:var(--muted);max-width:760px;margin:0 0 24px}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:24px 0}
+.metric,.lane{background:white;border:1px solid var(--line);border-radius:16px;padding:18px}
+.metric strong{display:block;font-size:1.5rem}.metric span{color:var(--muted);font-size:.9rem}
+.roadmap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.lane{border-top:5px solid var(--gray)}.lane.now{border-top-color:var(--green)}.lane.next{border-top-color:var(--blue)}.lane.cut{border-top-color:var(--red)}
+.lane h2{margin:0;font-size:1.25rem}.sub{color:var(--muted);font-size:.9rem;margin:3px 0 14px}
+.feature{border:1px solid var(--line);border-radius:12px;padding:13px;margin:10px 0;background:#fff}
+.feature h3{font-size:1rem;margin:0 0 4px}.meta{font-size:.84rem;color:var(--muted)}.why{margin:7px 0 0;font-size:.92rem}
+.tag{display:inline-block;border-radius:99px;background:#eef1f6;padding:2px 9px;font-size:.75rem;font-weight:700;margin-left:5px}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:7px 10px;cursor:pointer;font:inherit;font-size:.82rem}
+button:hover{background:#edf2f8}button:focus-visible{outline:3px solid #8bb9e8;outline-offset:2px}
+.details{margin-top:22px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+.details h2{margin:0 0 8px}.details p{margin:6px 0;color:var(--muted)}
+footer{color:var(--muted);font-size:.85rem;margin-top:22px}
+@media(max-width:760px){.roadmap{grid-template-columns:1fr}main{padding:24px 14px}}
+</style>
+</head>
+<body>
+<main>
+<div class="eyebrow">ROUTELOGIC VELOCITY · PRODUCT STRATEGY</div>
+<h1>Interactive product roadmap</h1>
+<p class="intro">Prioritize frontline workflow friction before expanding AI and management-facing capabilities. Select a feature to inspect its score and rationale; use the lane controls to explore alternative sequencing.</p>
+
+<section class="metrics" aria-label="Success metrics">
+  <div class="metric"><strong>64% → ≥85%</strong><span>Driver compliance adoption target</span></div>
+  <div class="metric"><strong>14.6 → ≤7 min</strong><span>Compliance task-time target</span></div>
+  <div class="metric"><strong>31 → &lt;15 min</strong><span>Daily workaround-time target</span></div>
+</section>
+
+<section class="roadmap" id="roadmap">
+  <div class="lane now" data-lane="Now"><h2>NOW · Build first</h2><div class="sub">Highest impact on measured workflow friction</div>
+    <article class="feature" data-id="B1"><h3>B1 · One-Click Compliance Checklist</h3><div class="meta">Value 5 · Effort 2 <span class="tag">Quick win</span></div><p class="why">Directly addresses the 14.6-minute compliance bottleneck and the 64% adoption gap.</p><div class="controls"><button data-move="Now">Now</button><button data-move="Next">Next</button><button data-move="Later">Later</button><button data-move="Cut">Cut</button></div></article>
+    <article class="feature" data-id="B3"><h3>B3 · Shift Handoff Wizard</h3><div class="meta">Value 4 · Effort 2 <span class="tag">Quick win</span></div><p class="why">Addresses handoff friction and saves approximately 6.8 minutes per day.</p><div class="controls"><button data-move="Now">Now</button><button data-move="Next">Next</button><button data-move="Later">Later</button><button data-move="Cut">Cut</button></div></article>
+  </div>
+  <div class="lane next" data-lane="Next"><h2>NEXT · Validate and expand</h2><div class="sub">Supporting improvements after core workflow validation</div>
+    <article class="feature" data-id="B2"><h3>B2 · Smart Daily Report Auto-Fill</h3><div class="meta">Value 4 · Effort 3 <span class="tag">Big bet</span></div><p class="why">Targets the 18% daily-report completion rate and reduces manual reporting effort.</p><div class="controls"><button data-move="Now">Now</button><button data-move="Next">Next</button><button data-move="Later">Later</button><button data-move="Cut">Cut</button></div></article>
+    <article class="feature" data-id="B6"><h3>B6 · Driver Alert Notifications</h3><div class="meta">Value 3 · Effort 2</div><p class="why">Helps drivers stay informed about route changes and compliance flags with relatively low effort.</p><div class="controls"><button data-move="Now">Now</button><button data-move="Next">Next</button><button data-move="Later">Later</button><button data-move="Cut">Cut</button></div></article>
+    <article class="feature" data-id="B9"><h3>B9 · Compliance Audit Trail Export</h3><div class="meta">Value 3 · Effort 2</div><p class="why">Supports regulatory audit needs and strengthens confidence in compliance records.</p><div class="controls"><button data-move="Now">Now</button><button data-move="Next">Next</button><button data-move="Later">Later</button><button data-move="Cut">Cut</button></div></article>
+  </div>
+  <div class="lane" data-lane="Later"><h2>LATER · Reassess</h2><div class="sub">Useful, but not the immediate constraint</div>
+    <article class="feature" data-id="B4"><h3>B4 · Mobile-First Coordinator Dashboard</h3><div class="meta">Value 3 · Effort 4</div><p class="why">Could simplify coordinator workflows, but requires broader effort than the immediate compliance fixes.</p><div class="controls"><button data-move="Now">Now</button><button data-move="Next">Next</button><button data-move="Later">Later</button><button data-move="Cut">Cut</button></div></article>
+    <article class="feature" data-id="B5"><h3>B5 · Step Progress Indicator</h3><div class="meta">Value 2 · Effort 1</div><p class="why">Easy to implement, but offers limited impact on the main adoption and completion problems.</p><div class="controls"><button data-move="Now">Now</button><button data-move="Next">Next</button><button data-move="Later">Later</button><button data-move="Cut">Cut</button></div></article>
+    <article class="feature" data-id="B8"><h3>B8 · Fleet Analytics Manager View</h3><div class="meta">Value 2 · Effort 4</div><p class="why">Supports management visibility but does not directly solve frontline execution problems.</p><div class="controls"><button data-move="Now">Now</button><button data-move="Next">Next</button><button data-move="Later">Later</button><button data-move="Cut">Cut</button></div></article>
+    <article class="feature" data-id="B10"><h3>B10 · In-App Coordinator Training</h3><div class="meta">Value 2 · Effort 2</div><p class="why">Could improve onboarding, but does not remove the underlying workflow complexity.</p><div class="controls"><button data-move="Now">Now</button><button data-move="Next">Next</button><button data-move="Later">Later</button><button data-move="Cut">Cut</button></div></article>
+  </div>
+  <div class="lane cut" data-lane="Cut"><h2>CUT · Defer</h2><div class="sub">Revisit only if adoption and user demand improve</div>
+    <article class="feature" data-id="B7"><h3>B7 · Contextual AI ETA Display</h3><div class="meta">Value 1 · Effort 4</div><p class="why">Current adoption is only 11%, and it does not address the primary compliance workflow friction.</p><div class="controls"><button data-move="Now">Now</button><button data-move="Next">Next</button><button data-move="Later">Later</button><button data-move="Cut">Cut</button></div></article>
+  </div>
+</section>
+
+<section class="details"><h2>Decision principle</h2><p>Build the compliance and handoff improvements first. Validate measurable adoption and task-time gains before expanding into additional AI capabilities, dashboards or secondary enhancements.</p><p><strong>Guardrails:</strong> Keep Core Dispatch CSAT at or above 4.2/5 and protect audit accuracy, data completeness and dispatch stability.</p></section>
+<footer>Scoring is a product-priority estimate based on the supplied M2/M3 evidence. Effort scores should be validated with Engineering. Changes made with the lane buttons are local to this open page.</footer>
+</main>
+<script>
+document.querySelectorAll('.feature button[data-move]').forEach(button=>{
+  button.addEventListener('click',()=>{
+    const card=button.closest('.feature');
+    const target=button.dataset.move;
+    const lane=document.querySelector('.lane[data-lane="'+target+'"]');
+    lane.appendChild(card);
+    card.querySelectorAll('button').forEach(b=>b.disabled=false);
+  });
+});
+</script>
+</body>
+</html>
